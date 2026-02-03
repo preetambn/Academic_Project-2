@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PSB - Loan Foreclosure Request</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            margin: 0;
+            padding: 20px;
+            background-color: #f5f5f5;
+            color: #333;
+        }
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            background-color: #fff;
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+        .header {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+        .header img {
+            height: 80px;
+            margin-bottom: 10px;
+        }
+        .header h1 {
+            color: #1a5276;
+            margin: 0;
+            font-size: 28px;
+        }
+        .content {
+            padding: 20px;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+            background-color: #f9f9f9;
+        }
+        .user-info {
+            margin-bottom: 20px;
+        }
+        .loan-details {
+            background-color: #eaf2f8;
+            padding: 20px;
+            border-radius: 5px;
+            margin-bottom: 20px;
+            border-left: 4px solid #1a5276;
+        }
+        .amount {
+            font-size: 24px;
+            font-weight: bold;
+            color: #006600;
+        }
+        .footer {
+            margin-top: 30px;
+            text-align: center;
+            font-size: 14px;
+            color: #666;
+        }
+        .signature {
+            margin-top: 40px;
+            text-align: right;
+        }
+        .details-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 15px 0;
+        }
+        .details-table th, .details-table td {
+            padding: 10px;
+            text-align: left;
+            border-bottom: 1px solid #ddd;
+        }
+        .details-table th {
+            background-color: #f2f2f2;
+            width: 40%;
+        }
+        .highlight {
+            background-color: #fffde7;
+            padding: 2px 5px;
+            border-radius: 3px;
+        }
+        .foreclosure-box {
+            background-color: #fff8e1;
+            padding: 20px;
+            border-radius: 5px;
+            margin: 25px 0;
+            border: 1px solid #ffd54f;
+            text-align: center;
+        }
+        .btn-foreclose {
+            background-color: #1a5276;
+            color: white;
+            border: none;
+            padding: 12px 25px;
+            font-size: 16px;
+            border-radius: 4px;
+            cursor: pointer;
+            margin-top: 15px;
+            font-weight: bold;
+            transition: background-color 0.3s;
+        }
+        .btn-foreclose:hover {
+            background-color: #154360;
+        }
+        .warning-text {
+            color: #d35400;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/55/Punjab_%26_Sind_Bank_logo.svg/1200px-Punjab_%26_Sind_Bank_logo.svg.png" alt="PSB Logo">
+            <h1>Punjab & Sind Bank</h1>
+            <p>Gold Loan Foreclosure Request</p>
+        </div>
+        
+        <div class="content">
+            <div class="user-info">
+                <p>Dear <strong>Shivaleela Basavaraj Neelappanavar</strong>,</p>
+                <p>Your Gold Loan account is currently active. You may choose to foreclose your loan by paying the outstanding amount.</p>
+            </div>
+            
+            <div class="loan-details">
+                <h3 style="margin-top: 0; color: #1a5276;">Loan Account Summary</h3>
+                
+                <table class="details-table">
+                    <tr>
+                        <th>Customer ID</th>
+                        <td>PSBGL7896541230</td>
+                    </tr>
+                    <tr>
+                        <th>Loan Account Number</th>
+                        <td>GL7896541230</td>
+                    </tr>
+                    <tr>
+                        <th>Loan Type</th>
+                        <td>Gold Loan (Overdraft Facility)</td>
+                    </tr>
+                    <tr>
+                        <th>Sanctioned Amount</th>
+                        <td>INR 5,50,000</td>
+                    </tr>
+                    <tr>
+                        <th>Current Outstanding</th>
+                        <td><span class="amount">INR 4,82,012</span></td>
+                    </tr>
+                    <tr>
+                        <th>Foreclosure Amount</th>
+                        <td><span class="amount">INR 4,82,012</span> <span class="warning-text">(including applicable charges)</span></td>
+                    </tr>
+                    <tr>
+                        <th>Last Transaction Date</th>
+                        <td>15-Jul-2023</td>
+                    </tr>
+                    <tr>
+                        <th>Account Status</th>
+                        <td><span style="color: #d35400; font-weight: bold;">Active - Eligible for Foreclosure</span></td>
+                    </tr>
+                </table>
+                
+                <h4>Loan Terms:</h4>
+                <ul>
+                    <li>Interest Rate: 10.25% p.a. (Reducing Balance)</li>
+                    <li>Original Tenure: 12 months (01-Aug-2022 to 01-Aug-2023)</li>
+                    <li>Gold Purity: 22 Karat (Total Weight: 125 grams)</li>
+                    <li>LTV Ratio: 75% of market value</li>
+                    <li>Foreclosure Charges: 1% of outstanding amount (waived if paid after 6 months)</li>
+                </ul>
+            </div>
+            
+            <div class="foreclosure-box">
+                <h3 style="color: #1a5276; margin-top: 0;">Foreclosure Request</h3>
+                <p>By proceeding with foreclosure, you agree to pay the outstanding amount of <span class="amount">INR 4,82,012</span> including applicable charges.</p>
+                <p class="warning-text">Please note: Foreclosing your loan may involve prepayment charges as per your loan agreement.</p>
+                
+                <button class="btn-foreclose" onclick="initiateForeclosure()">PROCEED WITH FORECLOSURE</button>
+                
+                <p style="font-size: 13px; margin-top: 15px;">You will be redirected to secure payment gateway for completing the transaction</p>
+            </div>
+            
+            <p>Upon successful payment, your gold ornaments will be released within 2 working days at your home branch.</p>
+            
+            <div class="signature">
+                <p>Sincerely,</p>
+                <p><strong>Rajesh Kumar</strong></p>
+                <p>Branch Manager</p>
+                <p>Punjab & Sind Bank</p>
+                <p>Bangalore Main Branch</p>
+                <p>Contact: 080-23456789</p>
+            </div>
+        </div>
+        
+        <div class="footer">
+            <p>This is a system generated document. No signature required.</p>
+            <p>For any queries, please contact our customer care at 1800-123-4567 or email us at customercare@psb.co.in</p>
+            <p>© 2023 Punjab & Sind Bank. All Rights Reserved. | CIN: U65190PB1908GOI008555</p>
+        </div>
+    </div>
+
+    <script>
+        function initiateForeclosure() {
+            // In a real implementation, this would connect to payment gateway
+            alert('Redirecting to secure payment gateway for foreclosure amount of INR 4,82,012');
+            // window.location.href = "https://psb.paymentgateway.com/foreclosure/GL7896541230";
+        }
+    </script>
+</body>
+</html>

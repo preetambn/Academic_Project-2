@@ -1,0 +1,493 @@
+<!DOCTYPE html>
+<html style="font-size: 16px;" lang="en"><head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta charset="utf-8">
+    <meta name="keywords" content="HELLO USER, login Here :">
+    <meta name="description" content="">
+    <title>REGISTER</title>
+    <!-- <link rel="stylesheet" href="nicepage.css" media="screen">
+<link rel="stylesheet" href="register.css" media="screen"> -->
+    <!-- <script class="u-script" type="text/javascript" src="jquery.js" defer=""></script>
+    <script class="u-script" type="text/javascript" src="nicepage.js" defer=""></script> -->
+    <meta name="generator" content="Nicepage 5.11.4, nicepage.com">
+    <link id="u-theme-google-font" rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:100,100i,300,300i,400,400i,500,500i,700,700i,900,900i|Open+Sans:300,300i,400,400i,500,500i,600,600i,700,700i,800,800i">
+    <link id="u-page-google-font" rel="stylesheet" href="https://fonts.googleapis.com/css?family=Akaya+Kanadaka:400">
+
+    {% load static %}
+    <!-- CSS FILES -->
+    <link rel="stylesheet" href="{% static 'register.css' %}">   
+    <link rel="stylesheet" type="text/css" href="{% static 'nicepage.css' %}"> 
+    
+    <!-- JAVSSCRIPT FILES -->
+    <script class="u-script" type="text/javascript" src="{% static 'jquery.js' %}" defer=""></script>
+    <script class="u-script" type="text/javascript" src="{% static 'nicepage.js' %}" defer=""></script> 
+    <script class="u-script" type="text/javascript" src="{% static 'index1.js' %}" defer=""></script> 
+
+
+    
+    <script type="application/ld+json">
+      {
+		"@context": "http://schema.org",
+		"@type": "Organization",
+		"name": "",
+		"logo": "images/INCHARHE1.png"
+}
+</script>
+    <meta name="theme-color" content="#478ac9">
+    <meta property="og:title" content="Page 1">
+    <meta property="og:type" content="website">
+  <meta data-intl-tel-input-cdn-path="intlTelInput/"></head>
+  <body class="u-body u-xl-mode" data-lang="en"><header class="u-align-center-sm u-align-center-xs u-clearfix u-header u-image u-header" id="sec-2b78" data-image-width="1226" data-image-height="790"><nav class="u-align-left u-menu u-menu-one-level u-offcanvas u-menu-1">
+        <div class="menu-collapse" style="font-size: 1rem;">
+          <a class="u-button-style u-custom-text-active-color u-custom-text-color u-nav-link" href="#">
+            <svg class="u-svg-link" preserveAspectRatio="xMidYMin slice" viewBox="0 0 302 302" style=""><use xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#svg-8a8f"></use></svg>
+            <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" id="svg-8a8f" x="0px" y="0px" viewBox="0 0 302 302" style="enable-background:new 0 0 302 302;" xml:space="preserve" class="u-svg-content"><g><rect y="36" width="302" height="30"></rect><rect y="236" width="302" height="30"></rect><rect y="136" width="302" height="30"></rect>
+</g><g></g><g></g><g></g><g></g><g></g><g></g><g></g><g></g><g></g><g></g><g></g><g></g><g></g><g></g><g></g></svg>
+          </a>
+        </div>
+        <div class="u-custom-menu u-nav-container">
+          <ul class="u-nav u-unstyled u-nav-1"><li class="u-nav-item"><a class="u-button-style u-nav-link u-text-active-palette-1-base u-text-hover-palette-2-base u-text-palette-1-base" href="/index" style="padding: 32px 40px;">Home</a>
+</li><li class="u-nav-item"><a class="u-button-style u-nav-link u-text-active-palette-1-base u-text-hover-palette-2-base u-text-palette-1-base" href="/aboutus" style="padding: 32px 40px;">About</a>
+</li><li class="u-nav-item"><a class="u-button-style u-nav-link u-text-active-palette-1-base u-text-hover-palette-2-base u-text-palette-1-base" href="/contactus" style="padding: 32px 40px;">Contact</a>
+</li></ul>
+        </div>
+        <div class="u-custom-menu u-nav-container-collapse">
+          <div class="u-align-center u-black u-container-style u-inner-container-layout u-opacity u-opacity-95 u-sidenav">
+            <div class="u-inner-container-layout u-sidenav-overflow">
+              <div class="u-menu-close"></div>
+              <ul class="u-align-center u-nav u-popupmenu-items u-unstyled u-nav-2"><li class="u-nav-item"><a class="u-button-style u-nav-link" href="/index">Home</a>
+</li><li class="u-nav-item"><a class="u-button-style u-nav-link" href="/aboutus">About</a>
+</li><li class="u-nav-item"><a class="u-button-style u-nav-link" href="/contactus">Contact</a>
+</li></ul>
+            </div>
+          </div>
+          <div class="u-black u-menu-overlay u-opacity u-opacity-70"></div>
+        </div>
+      </nav><a href="/index" class="u-image u-logo u-image-1" data-image-width="330" data-image-height="60">
+        <img src="static/images/finwise.png" class="u-logo-image u-logo-image-1">
+      </a>
+         <a href="/login" class="u-border-none u-btn u-btn-round u-button-style u-hover-palette-5-base u-palette-2-light-1 u-radius-6 u-btn-2">LOGIN</a>
+    </header>
+
+       <div class="container" align="center">
+    
+    <h2 style="font-family: 'Bradley Hand', cursive; color:lightgray;">BE A F I N ツ W I S E MEMBER</h2>
+    <h3 align="center" style="color:goldenrod;"> Hello User Register Here</h3>
+    
+    
+
+<!--------------------------------REGISTRATION FORM----------------------------------- -->
+
+
+    <form action="{% url 'saveuserregister' %}" method="post" >
+      {% csrf_token %}
+
+
+         <div>
+        <label style="color: darkgray;">Choose Your Country</label>
+      </div>
+      <!-- <div class="main">
+        <input type="text" name="contry" required>
+        <span></span>
+        <label>Country</label>
+      </div> -->
+
+  <select name="country" style="color: black;">
+    <option value="INDIA">INDIA</option>
+    <option value="SRI LANKA">SRI LANKA</option>
+    <option value="NEPAL">NEPAL</option>
+    <option value="PAKISTAN">PAKISTAN</option>
+    <option value="BANGLADESH">BANGLADESH</option>
+    <option value="BHUTAN">BHUTAN</option>
+  </select> 
+
+
+
+      <div class="main">
+        <input type="text" name="name" required>
+        <span></span>
+        <label>Full Name</label>
+      </div>
+
+     
+    
+      <div class="main" >
+        <label>Date Of Birth :</label>
+        <br/>
+        <br/>
+         <br/>
+
+        <input style="color: darkgray;" type="date" name="dob" required>
+
+        <span></span>
+      </div>
+
+  <!-- <div class="wrapper"> 
+ <input type="radio" name="gender" value="male" checked >
+ <input type="radio" name="gender" value="female" >
+   <label for="option-1" class="option option-1">
+     <div class="dot"></div>
+      <span>MALE</span>
+      </label>
+   <label for="option-2" class="option option-2">
+     <div class="dot"></div>
+      <span>FEMALE</span>
+   </label> 
+</div>  -->
+
+
+<div class="wrapper"> 
+  <input type="radio" name="gender" id="option-1" value="male" checked>
+  <input type="radio" name="gender" id="option-2" value="female">
+
+  <label for="option-1" class="option option-1">
+    <div class="dot"></div>
+    <span>MALE</span>
+  </label>
+
+  <label for="option-2" class="option option-2">
+    <div class="dot"></div>
+    <span>FEMALE</span>
+  </label> 
+</div>
+
+
+ <div class="main">
+        <input type="number" name="mob" minlength="10" maxlength="10" pattern="\d{10}" required >
+        <span></span>
+        <label>Mobile Number</label>
+      </div>
+
+
+        <div class="main">
+        <input type="email" name="email" required pattern="[a-zA-Z0-9._%+-]+@[a-z0-9.-]+\.[a-z]{2,}$">
+        <span></span>
+        <label>Email Id</label>
+      </div>
+
+      <div class="main">
+        <input type="text" name="username" required>
+        <span></span>
+        <label>Create Your Username</label>
+      </div>
+      <div class="main">
+        <input type="password" name="password" required id="pass1">
+        <span></span>
+        <label>Create Your Password</label>
+      </div>
+      <div align="left">
+      <button style="background-color: transparent;" type="button" onclick="shwopass1()">Show</button>
+      </div>
+      <div class="main">
+        <input type="password" required id="pass2">
+        <span></span>
+        <label>Confirm Your Password</label>
+      </div>
+      <div align="left">
+      <button style="background-color: transparent;" type="button" onclick="shwopass2()">Show</button>
+    </div>
+      <br>
+      <input type="submit" onclick="alertlogin()" value="REGISTER NOW">
+      </div>
+    </form>
+
+
+<!-- ------------------END OF REGISTRATION FORM------------------------ -->
+      <div class="signup">
+        Already a member?? <a href="/login">LOGIN HERE</a>
+</div>
+<br/>
+    <section class="u-backlink u-clearfix u-grey-80">
+        <span>Designed And Created By</span>
+      <p class="u-text">
+        <span>The Immortal</span>
+      </p>
+        <span>𒆜Asђωⱥtђⱥmⱥn𒆜 .</span>
+</body>
+<script type="text/javascript">
+
+function alertlogin(){
+  alert("You are registered Succcesfully. Press OK to Login")
+}
+  
+
+
+</script>
+
+<script>
+  function shwopass1() {
+    const passwordInput = document.getElementById("pass1");
+    const button = event.target;
+
+    if (passwordInput.type === "password") {
+      passwordInput.type = "text";
+      button.textContent = "Hide";
+    } else {
+      passwordInput.type = "password";
+      button.textContent = "Show";
+    }
+  }
+</script>
+
+<script>
+  function shwopass2() {
+    const passwordInput = document.getElementById("pass2");
+    const button = event.target;
+
+    if (passwordInput.type === "password") {
+      passwordInput.type = "text";
+      button.textContent = "Hide";
+    } else {
+      passwordInput.type = "password";
+      button.textContent = "Show";
+    }
+  }
+</script>
+
+
+
+<style type="text/css">
+
+  @import url(https://fonts.googleapis.com/css?family=Raleway);
+  
+  .container{   
+  margin-top: 20px;
+  margin-left: 390px;
+  width: 80%;
+  max-width: 900px;
+  max-height: auto;
+  padding: 60px 40px;
+  background: Blur;
+  backdrop-filter: blur(2px);
+ 
+}
+
+
+.container h1
+{
+  text-align: center;
+  color: dimgray;
+  font-size: 2.5rem;
+  font-weight: 600;
+  padding: 0 0 8px 0;
+}
+.container form
+{
+  padding: 0 50px;
+}
+form .main
+{
+  position: relative;
+  margin: 30px 0;
+  border-bottom: 2px solid darkgray;
+}
+.main input
+{
+  width: 100%;
+  padding: 0 5px;
+  font-size: 1rem;
+  height: 40px;
+  border: none;
+  outline: none;
+  background: none;
+  color: darkgray;
+}
+.main label
+{
+  position: absolute;
+  top: 50%;
+  left: 6px;
+  color: darkgray;
+  transform: translateY(-50%);
+  font-size: 1.1rem;
+  pointer-events: none;
+  transition: all .40s ease;
+}
+.main span::before
+{
+  position: absolute;
+  content: '';
+  left: 0;
+  top: 35px;
+  width: 100%;
+  height: 2px;
+}
+.main input:focus ~ label,
+.main input:valid ~ label
+{
+  top: -3px;
+  color: #fff;
+}
+
+.pass
+{
+  margin: -6px 0 20px 5px;
+  color: darkgray;
+  cursor: pointer;
+}
+.pass:hover
+{
+  text-decoration: underline;
+}
+input[type="submit"]
+{
+  height: 45px;
+  width: 100%;
+  border: none;
+  background: darkgray;
+  color: #fff;
+  font-size: 1.1rem;
+  border-radius: 16px;
+  cursor: pointer;
+}
+input[type="submit"]:hover
+{
+  background: darkcyan;
+}
+.signup
+{
+  color: #008CBA;
+  font-size: 1rem;
+  text-align: center;
+  margin: 30px 0;
+  cursor: pointer;
+}
+.signup a
+{
+  margin-left: 10px;
+  text-decoration: none;
+}
+.signup a:hover
+{
+  text-decoration: underline;
+}
+
+@media (max-width: 525px)
+{
+  body{
+    padding: 0 2%;
+      }
+  .container
+  {
+    padding: 10px 5px;
+  }
+}
+
+select {
+  width: 710px;
+height: 30px;
+  border: 0 !important;
+  align-content: center;
+  background-color: darkgray;
+  /* needed */
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  appearance: none;
+ 
+    background-size: .6em;
+    background-position: calc(100% - 1.3em) center;
+    background-repeat: no-repeat;
+}
+select::-ms-expand {
+    display: none;
+}
+
+
+
+.wrapper{
+  display: inline-flex;
+  background: transparent;
+  height: 70px;
+  width: 300px;
+  align-items: center;
+  justify-content: space-evenly;
+  border-radius: 5px;
+  padding: 20px 15px;
+  box-shadow: 5px 5px 30px rgba(21, 13, 13, 0.2);
+}
+.wrapper .option{
+  background: rgb(10, 5, 5);
+  height: 100%;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-evenly;
+  margin: 0 10px;
+  border-radius: 5px;
+  cursor: pointer;
+  padding: 0 10px;
+  border: 2px solid white;
+  transition: all 0.3s ease;
+}
+.wrapper .option .dot{
+  height: 20px;
+  width: 20px;
+  background: #fdf1f1;
+  border-radius: 50%;
+  position: relative;
+}
+.wrapper .option .dot::before{
+  position: absolute;
+  content: "";
+  top: 4px;
+  left: 4px;
+  width: 12px;
+  height: 12px;
+  background: #03030397;
+  border-radius: 50%;
+  opacity: 0;
+  transform: scale(1.5);
+  transition: all 0.3s ease;
+}
+input[type="radio"]{
+  display: none;
+}
+/* #option-1:checked:checked ~ .option-1,
+#option-2:checked:checked ~ .option-2{
+  border-color: #f50909;
+  background: #e70606;
+}
+#option-1:checked:checked ~ .option-1 .dot,
+#option-2:checked:checked ~ .option-2 .dot{
+  background: #000000;
+}
+#option-1:checked:checked ~ .option-1 .dot::before,
+#option-2:checked:checked ~ .option-2 .dot::before{
+  opacity: 1;
+  transform: scale(1);
+}
+.wrapper .option span{
+  font-size: 20px;
+  color: #808080;
+}
+#option-1:checked:checked ~ .option-1 span,
+#option-2:checked:checked ~ .option-2 span{
+  color: #070606;
+} */
+
+
+#option-1:checked ~ .option-1,
+#option-2:checked ~ .option-2 {
+  border-color: #f50909;
+  background: #e70606;
+}
+
+#option-1:checked ~ .option-1 .dot,
+#option-2:checked ~ .option-2 .dot {
+  background: #000000;
+}
+
+#option-1:checked ~ .option-1 .dot::before,
+#option-2:checked ~ .option-2 .dot::before {
+  opacity: 1;
+  transform: scale(1);
+}
+
+#option-1:checked ~ .option-1 span,
+#option-2:checked ~ .option-2 span {
+  color: #070606;
+}
+
+
+</style>
+</html>

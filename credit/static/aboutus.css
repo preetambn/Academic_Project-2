@@ -1,0 +1,152 @@
+.u-section-1 .u-sheet-1 {
+  min-height: 907px;
+}
+
+.u-section-1 .u-image-1 {
+  object-position: 50% 100%;
+  width: 722px;
+  height: 457px;
+  margin: 200px auto 0 0;
+}
+
+.u-section-1 .u-image-2 {
+  width: 794px;
+  height: 398px;
+  margin: -335px auto 0 153px;
+}
+
+.u-section-1 .u-group-1 {
+  min-height: 513px;
+  width: 408px;
+  background-image: none;
+  height: auto;
+  box-shadow: 5px 5px 20px 0 rgba(0,0,0,0.2);
+  margin: -520px 10px 60px auto;
+}
+
+.u-section-1 .u-container-layout-1 {
+  padding: 0 13px 18px;
+}
+
+.u-section-1 .u-text-1 {
+  font-size: 3.75rem;
+  margin: 19px 27px 0;
+}
+
+.u-section-1 .u-text-2 {
+  font-size: 1.125rem;
+  margin: 24px 27px 0;
+}
+
+.u-section-1 .u-btn-1 {
+  border-style: solid;
+  background-image: none;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  margin: 53px auto 0;
+  padding: 13px 41px 14px 40px;
+}
+
+@media (max-width: 1199px) {
+  .u-section-1 .u-image-2 {
+    margin-left: 146px;
+  }
+
+  .u-section-1 .u-group-1 {
+    height: auto;
+  }
+
+  .u-section-1 .u-text-1 {
+    margin-left: 54px;
+  }
+}
+
+@media (max-width: 991px) {
+  .u-section-1 .u-sheet-1 {
+    min-height: 1183px;
+  }
+
+  .u-section-1 .u-image-1 {
+    width: 720px;
+    height: 456px;
+  }
+
+  .u-section-1 .u-image-2 {
+    width: 720px;
+    height: 361px;
+    margin-top: -334px;
+    margin-left: 0;
+  }
+
+  .u-section-1 .u-group-1 {
+    margin-top: -483px;
+  }
+}
+
+@media (max-width: 767px) {
+  .u-section-1 .u-sheet-1 {
+    min-height: 1154px;
+  }
+
+  .u-section-1 .u-image-1 {
+    width: 540px;
+    height: 342px;
+  }
+
+  .u-section-1 .u-image-2 {
+    width: 540px;
+    height: 271px;
+    margin-top: -220px;
+  }
+
+  .u-section-1 .u-group-1 {
+    margin-top: -393px;
+  }
+
+  .u-section-1 .u-container-layout-1 {
+    padding-left: 20px;
+    padding-right: 20px;
+  }
+
+  .u-section-1 .u-text-1 {
+    font-size: 2.25rem;
+  }
+}
+
+@media (max-width: 575px) {
+  .u-section-1 .u-sheet-1 {
+    min-height: 1139px;
+  }
+
+  .u-section-1 .u-image-1 {
+    width: 340px;
+    height: 215px;
+  }
+
+  .u-section-1 .u-image-2 {
+    width: 340px;
+    height: 171px;
+    margin-top: -93px;
+  }
+
+  .u-section-1 .u-group-1 {
+    width: 340px;
+    margin-top: -293px;
+    margin-right: 0;
+  }
+
+  .u-section-1 .u-text-1 {
+    margin-left: 18px;
+    margin-right: 0;
+    font-size: 1.875rem;
+  }
+
+  .u-section-1 .u-text-2 {
+    margin-left: 9px;
+    margin-right: 9px;
+  }
+
+  .u-section-1 .u-btn-1 {
+    margin-left: 9px;
+  }
+}
